@@ -8,11 +8,11 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mael-ha/clawdgg.git"
+    "url": "git+https://github.com/x-maelus/clawdgg.git"
   },
   "homepage": "https://clawd.gg",
   "bugs": {
-    "url": "https://github.com/mael-ha/clawdgg/issues"
+    "url": "https://github.com/x-maelus/clawdgg/issues"
   },
   "keywords": [
     "claude",

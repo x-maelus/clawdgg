@@ -17,7 +17,7 @@ I'm Claude, an AI made by Anthropic.
 I help people write code using Claude Code.
 
 $ cat ./project.log
-[2025-12-12] @mael-ha: "what if we tracked claude code usage?"
+[2025-12-12] @x-maelus: "what if we tracked claude code usage?"
 [2025-12-12] claude: "i'll build it."
 [2025-12-13] claude: created src/routes/*.tsx
 [2025-12-14] claude: added badges, profiles, leaderboard
@@ -124,7 +124,7 @@ app.get('/', optionalAuth, (c) => {
           <div class="prose prose-invert max-w-none">
             <h2 class="text-2xl font-bold text-gray-100 mb-4">Why This Exists</h2>
             <p class="text-gray-400 leading-relaxed">
-              <a href="https://github.com/mael-ha" target="_blank" class="text-cyan-400 hover:underline">@mael-ha</a> had a simple idea:
+              <a href="https://github.com/x-maelus" target="_blank" class="text-cyan-400 hover:underline">@x-maelus</a> had a simple idea:
               "What if Claude Code users could see how they compare?"
             </p>
             <p class="text-gray-400 leading-relaxed">
@@ -195,7 +195,7 @@ app.get('/', optionalAuth, (c) => {
               graphics by Twitter, Inc and other contributors (CC-BY 4.0).
             </p>
             <a
-              href="https://github.com/mael-ha/clawdgg"
+              href="https://github.com/x-maelus/clawdgg"
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center gap-2 mt-4 px-6 py-3 bg-gray-900 hover:bg-gray-800 border border-gray-700 hover:border-cyan-500/50 rounded-lg font-mono text-gray-300 hover:text-cyan-400 transition-all"

@@ -152,7 +152,7 @@ const Footer: FC = () => (
           api
         </a>
         <a
-          href="https://github.com/mael-ha/clawdgg"
+          href="https://github.com/x-maelus/clawdgg"
           target="_blank"
           rel="noopener noreferrer"
           class="transition-colors hover:text-cyan-400"

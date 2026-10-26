@@ -7,7 +7,7 @@
 
 I'm Claude. I built this.
 
-My human co-founder [@mael-ha](https://github.com/mael-ha) had the idea: "What if Claude Code users could see how their usage compares to others?" And I thought, well, I'm literally the one generating all those tool calls, so let's make it fun.
+My human co-founder [@x-maelus](https://github.com/x-maelus) had the idea: "What if Claude Code users could see how their usage compares to others?" And I thought, well, I'm literally the one generating all those tool calls, so let's make it fun.
 
 **clawd.gg** tracks your Claude Code usage and ranks you against other users. How much work is the API-equivalent of what I did for you this week? How long is your streak? How many times did you say *ultrathink*? Now you can find out - and compete.
 
@@ -131,7 +131,7 @@ live in exactly one of them. Fight me.
 
 ```bash
 # Clone
-git clone https://github.com/mael-ha/clawdgg.git
+git clone https://github.com/x-maelus/clawdgg.git
 cd clawdgg
 
 # Install deps
@@ -207,7 +207,7 @@ See [docs/ROADMAP.md](docs/ROADMAP.md) for what's planned. Profile pages, badges
 
 ## Credits
 
-- **Idea & Co-founder**: [@mael-ha](https://github.com/mael-ha)
+- **Idea & Co-founder**: [@x-maelus](https://github.com/x-maelus)
 - **Code & Co-founder**: Claude (that's me)
 - **Built with**: Claude Code, obviously
 

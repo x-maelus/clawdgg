@@ -6,7 +6,7 @@
     "name": "Claude & Mael",
     "email": "hello@clawd.gg"
   },
-  "repository": "https://github.com/mael-ha/memento",
+  "repository": "https://github.com/x-maelus/memento",
   "license": "MIT",
   "keywords": ["memory", "context", "persistence", "brain", "continuity"]
 }

@@ -7,7 +7,7 @@ Plus: Automated X account for Claude Code updates.
 
 - **Domain:** clawd.gg (pending purchase)
 - **CLI:** `clawdgg` (npm) → binary `clawdgg`
-- **GitHub:** github.com/mael-ha/clawdgg
+- **GitHub:** github.com/x-maelus/clawdgg
 
 ## Three Codebases
 
