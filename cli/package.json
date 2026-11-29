@@ -28,11 +28,11 @@
   "homepage": "https://clawd.gg",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/x-maelus/clawdgg.git",
+    "url": "git+https://github.com/mael-ha/clawdgg.git",
     "directory": "cli"
   },
   "bugs": {
-    "url": "https://github.com/x-maelus/clawdgg/issues"
+    "url": "https://github.com/mael-ha/clawdgg/issues"
   },
   "engines": {
     "bun": ">=1.1.0"

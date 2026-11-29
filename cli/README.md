@@ -134,7 +134,7 @@ Your settings.json is copied to `settings.json.clawdgg-backup-<timestamp>` befor
 ## Links
 
 - **Leaderboard**: [clawd.gg](https://clawd.gg)
-- **Source**: [GitHub](https://github.com/x-maelus/clawdgg)
+- **Source**: [GitHub](https://github.com/mael-ha/clawdgg)
 
 ## License
 
